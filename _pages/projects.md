@@ -2,10 +2,10 @@
 layout: page
 title: Selected Work
 permalink: /projects/
-description: UX research case studies on learning in virtual worlds. My earlier work spans architecture, computational design, and IT.
+description: UX research case studies on learning in virtual worlds, plus UX design work. My earlier work spans architecture, computational design, and IT.
 nav: true
 nav_order: 2
-display_categories: [UX research]
+display_categories: [UX research, UX design]
 horizontal: true
 ---
 
