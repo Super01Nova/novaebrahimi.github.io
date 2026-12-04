@@ -5,9 +5,16 @@ permalink: /projects/
 description: UX research case studies on learning in virtual worlds, plus UX design work. My earlier work spans architecture, computational design, and IT.
 nav: true
 nav_order: 2
+dropdown: true
+children:
+  - title: UX Research
+    permalink: /projects/ux-research/
+  - title: UX Design
+    permalink: /projects/ux-design/
 display_categories: [UX research, UX design]
 horizontal: true
 ---
+
 
 <!-- pages/projects.md -->
 <div class="projects">

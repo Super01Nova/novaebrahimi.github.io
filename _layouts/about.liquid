@@ -38,19 +38,28 @@ layout: default
     {% endif %}
 
     <div class="clearfix">{{ content }}</div>
-        <!-- Featured projects -->
+    <!-- Featured projects: one row per category -->
     {% if page.featured_projects %}
       <h2>
         <a href="{{ '/projects/' | relative_url }}" style="color: inherit">Selected Work</a>
       </h2>
-      {% assign sorted_projects = site.projects | sort: "importance" %}
-      <div class="projects">
-        <div class="row row-cols-1 row-cols-md-3">
-          {% for project in sorted_projects %}
-            {% include projects.liquid %}
-          {% endfor %}
-        </div>
-      </div>
+      {% assign featured_sections = "UX research|UX design" | split: "|" %}
+      {% for category in featured_sections %}
+        {% assign category_projects = site.projects | where: "category", category | sort: "importance" %}
+        {% if category_projects.size > 0 %}
+          {% assign category_slug = category | slugify %}
+          <h3 class="mt-4">
+            <a href="{{ '/projects/' | append: category_slug | append: '/' | relative_url }}" style="color: inherit">{{ category }}</a>
+          </h3>
+          <div class="projects">
+            <div class="row row-cols-1 row-cols-md-3">
+              {% for project in category_projects %}
+                {% include projects.liquid %}
+              {% endfor %}
+            </div>
+          </div>
+        {% endif %}
+      {% endfor %}
     {% endif %}
 
     <!-- News -->
