@@ -2,8 +2,7 @@
 layout: page
 title: Sa'd al-Saltaneh Caravanserai
 description: Adaptive reuse of a Qajar-era caravanserai in Qazvin, Iran, as a cultural, commercial and service center.
-img: assets/img/case-studies\architecture\saad-al-saltaneh.webp
-
+img: assets/img/case-studies/architecture/saad-al-saltaneh/render-infill.png
 importance: 1
 category: Architecture
 related_publications: false
@@ -16,7 +15,7 @@ related_publications: false
 | **Firm** | Emarat-e Khorshid Consulting Engineers (architecture and restoration) |
 | **Client** | Private client |
 | **Role** | Junior architect. I developed the architectural design within the project team: zoning, plans, sections and the new commercial wing. |
-| **Year** | [Year] |
+| **Year** | 2013 |
 | **Scope** | Feasibility study, zoning, restoration and reconstruction strategy, new-build design |
 
 ## Context
@@ -25,8 +24,11 @@ Built during the Qajar era, the Sa'd al-Saltaneh Caravanserai is one of the best
 
 The goal of the project was to turn the caravanserai into a historic, cultural, commercial and service complex, so that it becomes a living part of the city again rather than an underused monument.
 
-<!-- IMAGE: location map. Save as assets/img/projects/saad-al-saltaneh/site-location.webp -->
-{% include figure.liquid loading="lazy" path="assets/img/projects/saad-al-saltaneh/site-location.webp" class="img-fluid rounded z-depth-1" zoomable=true alt="Map of central Qazvin showing the caravanserai site and nearby landmarks" %}
+<div class="row">
+  <div class="col-sm mt-3 mt-md-0">
+    {% include figure.liquid loading="lazy" path="assets/img/case-studies/architecture/saad-al-saltaneh/site-location.png" class="img-fluid rounded z-depth-1" zoomable=true alt="Map of central Qazvin showing the caravanserai site and nearby landmarks" %}
+  </div>
+</div>
 <div class="caption">The site in central Qazvin, close to the city's main historic landmarks.</div>
 
 ## Existing condition
@@ -39,8 +41,11 @@ The survey divided the site into three zones, each needing a different kind of w
 | Ruined zone | 1,042 m² | Rebuilding and restoration |
 | Modern zone | 1,480 m² | New design |
 
-<!-- IMAGE: existing zones plan and current section. Save as assets/img/projects/saad-al-saltaneh/existing-zones.webp -->
-{% include figure.liquid loading="lazy" path="assets/img/projects/saad-al-saltaneh/existing-zones.webp" class="img-fluid rounded z-depth-1" zoomable=true alt="Plan of the existing caravanserai divided into historic, ruined and modern zones, with a section of the current condition" %}
+<div class="row">
+  <div class="col-sm mt-3 mt-md-0">
+    {% include figure.liquid loading="lazy" path="assets/img/case-studies/architecture/saad-al-saltaneh/existing-zones.png" class="img-fluid rounded z-depth-1" zoomable=true alt="Plan of the existing caravanserai divided into historic, ruined and modern zones, with a section of the current condition" %}
+  </div>
+</div>
 <div class="caption">Existing condition: standing historic fabric, ruined areas and the open modern zone, with a section through the current building.</div>
 
 ## Design approach
@@ -62,9 +67,6 @@ Floor area by type of work, across all levels:
 
 ## Proposed uses
 
-{% include figure.liquid loading="lazy" path="assets/img/projects/saad-al-saltaneh/plan-ground-floor.webp" class="img-fluid rounded z-depth-1" zoomable=true alt="Ground floor zoning plan of the caravanserai" %}
-<div class="caption">Ground floor zoning. Restored historic wings frame the courtyard, and the new wing closes the south side.</div>
-
 | # | Use | Location | Area | Type of work |
 | --- | --- | --- | --- | --- |
 | 1 | Commercial and cultural units | Historic ground floor | 1,103 m² | Restored |
@@ -80,39 +82,61 @@ Floor area by type of work, across all levels:
 | 11 | Chain store storage | Historic basement | 478 m² | Rebuilt |
 | 12 | Mechanical room | Historic basement | 106 m² | Rebuilt |
 
-{% include figure.liquid loading="lazy" path="assets/img/projects/saad-al-saltaneh/plan-upper-and-basement.webp" class="img-fluid rounded z-depth-1" zoomable=true alt="Zoning plans of the upper floor and basement" %}
-<div class="caption">Upper floor and basement zoning, including the new retail wing around a sunken court.</div>
+## Plans by level
 
-## Plans
-
-<!-- IMAGE: plan at level +1.20. Save as assets/img/projects/saad-al-saltaneh/plan-level-plus-1-20.webp -->
-{% include figure.liquid loading="lazy" path="assets/img/projects/saad-al-saltaneh/plan-level-plus-1-20.webp" class="img-fluid rounded z-depth-1" zoomable=true alt="Plan at level +1.20" %}
+<div class="row">
+  <div class="col-sm mt-3 mt-md-0">
+    {% include figure.liquid loading="lazy" path="assets/img/case-studies/architecture/saad-al-saltaneh/plan-level-plus-1-20.webp" class="img-fluid rounded z-depth-1" zoomable=true alt="Plan at level +1.20" %}
+  </div>
+</div>
 <div class="caption">Level +1.20: supermarket, traditional restaurant, historic-cultural shops and the new commercial zone.</div>
 
-<!-- IMAGE: plan at level -2.10. Save as assets/img/projects/saad-al-saltaneh/plan-level-minus-2-10.webp -->
-{% include figure.liquid loading="lazy" path="assets/img/projects/saad-al-saltaneh/plan-level-minus-2-10.webp" class="img-fluid rounded z-depth-1" zoomable=true alt="Plan at level -2.10" %}
+<div class="row">
+  <div class="col-sm mt-3 mt-md-0">
+    {% include figure.liquid loading="lazy" path="assets/img/case-studies/architecture/saad-al-saltaneh/plan-level-minus-2-10.webp" class="img-fluid rounded z-depth-1" zoomable=true alt="Plan at level -2.10" %}
+  </div>
+</div>
 <div class="caption">Level -2.10: service spaces under the historic wing and retail around the courtyard.</div>
 
-<!-- IMAGE: plan at level -6.50. Save as assets/img/projects/saad-al-saltaneh/plan-level-minus-6-50.webp -->
-{% include figure.liquid loading="lazy" path="assets/img/projects/saad-al-saltaneh/plan-level-minus-6-50.webp" class="img-fluid rounded z-depth-1" zoomable=true alt="Plan at level -6.50" %}
+<div class="row">
+  <div class="col-sm mt-3 mt-md-0">
+    {% include figure.liquid loading="lazy" path="assets/img/case-studies/architecture/saad-al-saltaneh/plan-level-minus-6-50.webp" class="img-fluid rounded z-depth-1" zoomable=true alt="Plan at level -6.50" %}
+  </div>
+</div>
 <div class="caption">Level -6.50: the lower commercial level around the central courtyard.</div>
 
 ## Sections
 
-<!-- IMAGE: sections A-A, B-B and C-C. Save as assets/img/projects/saad-al-saltaneh/sections.webp -->
-{% include figure.liquid loading="lazy" path="assets/img/projects/saad-al-saltaneh/sections.webp" class="img-fluid rounded z-depth-1" zoomable=true alt="Sections A-A, B-B and C-C through the caravanserai and the new wing" %}
+<div class="row">
+  <div class="col-sm mt-3 mt-md-0">
+    {% include figure.liquid loading="lazy" path="assets/img/case-studies/architecture/saad-al-saltaneh/sections.png" class="img-fluid rounded z-depth-1" zoomable=true alt="Sections A-A, B-B and C-C through the caravanserai and the new wing" %}
+  </div>
+</div>
 <div class="caption">Sections A-A, B-B and C-C. The new commercial levels step down below ground, leaving the historic vaults and facades as the visible skyline.</div>
 
 ## The new commercial wing
 
-<!-- IMAGE: infill render. Save as assets/img/projects/saad-al-saltaneh/render-infill.webp -->
-{% include figure.liquid loading="lazy" path="assets/img/projects/saad-al-saltaneh/render-infill.webp" class="img-fluid rounded z-depth-1" zoomable=true alt="Render of the glass-roofed infill in the historic courtyard" %}
+<div class="row">
+  <div class="col-sm mt-3 mt-md-0">
+    {% include figure.liquid loading="lazy" path="assets/img/case-studies/architecture/saad-al-saltaneh/render-infill.png" class="img-fluid rounded z-depth-1" zoomable=true alt="Render of the glass-roofed infill in the historic courtyard" %}
+  </div>
+</div>
 <div class="caption">Infill in the historic fabric: a glass roof brings daylight to the commercial levels below the courtyard.</div>
 
-<!-- IMAGE: commercial interior render. Save as assets/img/projects/saad-al-saltaneh/render-interior.webp -->
-{% include figure.liquid loading="lazy" path="assets/img/projects/saad-al-saltaneh/render-interior.webp" class="img-fluid rounded z-depth-1" zoomable=true alt="Render of the commercial zone interior with two levels of shops" %}
-<div class="caption">Commercial zone interior.</div>
+<div class="row">
+  <div class="col-sm mt-3 mt-md-0">
+    {% include figure.liquid loading="lazy" path="assets/img/case-studies/architecture/saad-al-saltaneh/render-interior2.png" class="img-fluid rounded z-depth-1" zoomable=true alt="Render of the commercial zone interior with two levels of shops" %}
+  </div>
+</div>
+<div class="caption">View from the upper gallery: open balconies connect the two retail levels and keep sightlines across the space.</div>
+
+<div class="row">
+  <div class="col-sm mt-3 mt-md-0">
+    {% include figure.liquid loading="lazy" path="assets/img/case-studies/architecture/saad-al-saltaneh/render-interior.png" class="img-fluid rounded z-depth-1" zoomable=true alt="Render of the commercial zone interior with two levels of shops" %}
+  </div>
+</div>
+<div class="caption">Commercial zone interior: a double-height street of shops under a glass roof, with daylight reaching both levels.</div>
 
 ## Reflection
 
-[One or two sentences: what this project taught you about fitting new uses to an existing spatial structure, and how that carries into your UX work.]
+Bringing commerce into a historic monument raises a basic question: how much can a place change before it loses what makes it worth visiting? Here, that meant balancing respect for the caravanserai's history and character with the needs of a commercial center that actually works. Shops need visibility, daylight and easy movement, while a historic building needs restraint so its proportions and atmosphere stay intact. Placing the new commercial wing below ground and fitting uses to the existing spaces was my way of reconciling the two, and it taught me to look for the solution inside the constraints of a place rather than working against them.
