@@ -4,7 +4,7 @@ title: UX Research
 permalink: /projects/ux-research/
 description: UX research case studies on learning in virtual worlds.
 nav: false
-display_categories: [UX research]
+display_categories: [UX Research]
 horizontal: true
 ---
 

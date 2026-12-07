@@ -11,7 +11,10 @@ children:
     permalink: /projects/ux-research/
   - title: UX Design
     permalink: /projects/ux-design/
-display_categories: [UX research, UX design]
+  - title: divider
+  - title: Architecture & Computational Design
+    permalink: /projects/architecture/  
+display_categories: [UX Research, UX Design]
 horizontal: true
 ---
 

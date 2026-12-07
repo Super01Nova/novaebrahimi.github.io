@@ -4,7 +4,7 @@ title: "Same Actions, Different Signals:  Virtual World Design Patterns"
 description: AI-assisted comparative interface analysis using a vision-language model, clustering, and expert review
 img: assets/img/case-studies/p3-thumb.png
 importance: 3
-category: UX research
+category: UX Research
 toc:
   sidebar: left
 ---

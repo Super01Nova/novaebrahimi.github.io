@@ -43,7 +43,7 @@ layout: default
       <h2>
         <a href="{{ '/projects/' | relative_url }}" style="color: inherit">Selected Work</a>
       </h2>
-      {% assign featured_sections = "UX research|UX design" | split: "|" %}
+      {% assign featured_sections = "UX Research|UX Design" | split: "|" %}
       {% for category in featured_sections %}
         {% assign category_projects = site.projects | where: "category", category | sort: "importance" %}
         {% if category_projects.size > 0 %}

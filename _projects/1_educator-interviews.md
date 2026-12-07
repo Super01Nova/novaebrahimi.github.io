@@ -4,7 +4,7 @@ title: "Why Copied Classrooms Sit Empty: Lessons from Expert Educators"
 description: Expert interviews, thematic synthesis, and an experience framework for virtual learning spaces
 img: assets/img/case-studies/p1-thumb.png
 importance: 1
-category: UX research
+category: UX Research
 toc:
   sidebar: left
 ---
