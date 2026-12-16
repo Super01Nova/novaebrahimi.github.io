@@ -8,6 +8,21 @@ nav_order: 1
 
 <div class="publications">
 
+<h3 class="year">2026</h3>
+
+<ol class="bibliography">
+
+<li>
+<div class="title">Design Patterns for Socio-Spatial Embodiment in Desktop Virtual World Learning Environments: Toward a Pattern Language</div>
+<div class="author">Nova Ebrahimi</div>
+<div class="periodical"><em>PhD dissertation, University of North Carolina at Charlotte</em>, 2026</div>
+<div class="links">
+  <a href="https://www.proquest.com/docview/3419950751" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">ProQuest</a>
+</div>
+</li>
+
+</ol>
+
 <h3 class="year">2025</h3>
 
 <ol class="bibliography">

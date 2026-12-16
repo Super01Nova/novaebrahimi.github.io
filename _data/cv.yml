@@ -11,7 +11,7 @@
         <br> Human-Centered Computing Lab
       year: "2021 – 2026"
       description:
-        - "Dissertation: Design Patterns for Socio-Spatial Embodiment in Desktop Virtual World Learning Environments: Toward a Pattern Language"
+        - 'Dissertation: <a href="https://www.proquest.com/docview/3419950751" target="_blank" rel="noopener noreferrer">Design Patterns for Socio-Spatial Embodiment in Desktop Virtual World Learning Environments: Toward a Pattern Language</a>'
         - "Defended November 5, 2026"
 
         
@@ -61,9 +61,14 @@
 - title: Design Research & Teaching Experience
   type: time_table
   contents:
+    - title: Adjunct Professor
+      institution: University of North Carolina at Charlotte, NC
+      year: "Spring 2027"
+      description:
+        - "Instructor of record for Interaction Design Project, a capstone course where graduating students develop portfolio-ready interaction design projects"
     - title: Teaching Assistant
       institution: Human-Centered Computing Lab, UNC Charlotte
-      year: "2021 – Present"
+      year: "2021 – 2026"
       description:
         - Developed the Socio-Spatial Embodiment Model for virtual learning environments through mixed-methods research, published across 5 venues (FIE 2022, 2024, 2025; ACM ISS 2023; Virtual Worlds Journal)
         - Conducted comprehensive qualitative research including in-depth educator interviews and student focus groups, to identify design strategies and interface patterns in virtual world education
@@ -100,6 +105,7 @@
 - title: Publications
   type: list
   contents:
+    - 'PhD dissertation, available on <a href="https://www.proquest.com/docview/3419950751" target="_blank" rel="noopener noreferrer">ProQuest</a>'
     - 8 peer-reviewed publications in virtual learning environments and HCI
     - 7 first-author papers on socio-spatial embodiment and virtual world design
     - See <a href="/publications/">publications page</a> for full list
