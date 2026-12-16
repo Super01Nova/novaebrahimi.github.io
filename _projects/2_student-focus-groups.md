@@ -94,7 +94,7 @@ The platforms are complements, not competitors. Each one's strengths cover the o
 ## Publication
 
 - **Student Experiences in Online Learning Environments: A Comparative Study of Virtual Worlds and Video Conferencing Platforms.** A. N. Ebrahimi and H. Ramaprasad. *IEEE Digital Education and MOOCS Conference (DEMOcon)*, 2025.<br>
-  <a href="{{ '/assets/pdf/ebrahimi2025student.pdf' | relative_url }}" class="btn btn-sm z-depth-0" role="button">PDF</a>
-  <a href="https://doi.org/10.1109/DEMOcon65705.2025.XXXXXXXX" class="btn btn-sm z-depth-0" role="button">Online</a> <!-- TODO: replace XXXXXXXX with this paper's IEEE Xplore DOI number -->
+  <a href="{{ '/assets/pdf/Student_Experiences_in_Online_learning_Environments.pdf' | relative_url }}" class="btn btn-sm z-depth-0" role="button">PDF</a>
+  <a href="https://doi.org/10.1109/DEMOcon65705.2025.11282545" class="btn btn-sm z-depth-0" role="button">Online</a>
 
 **Related case studies:** [Why Copied Classrooms Sit Empty: Lessons from Expert Educators]({{ '/projects/1_educator-interviews/' | relative_url }}) · [Same Actions, Different Signals:  Virtual World Design Patterns]({{ '/projects/3_interface-patterns/' | relative_url }})

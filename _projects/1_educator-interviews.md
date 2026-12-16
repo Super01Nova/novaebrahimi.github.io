@@ -110,16 +110,16 @@ I coded alone to keep interpretation consistent across a large, context-heavy da
 ## Publications
 
 - **Interaction Design Strategies for Socio-Spatial Embodiment in Virtual World Learning.** A. N. Ebrahimi and H. Ramaprasad. *Virtual Worlds* (MDPI), 2025. Editor's Choice Article.<br>
-  <a href="{{ '/assets/pdf/ebrahimi2025interaction.pdf' | relative_url }}" class="btn btn-sm z-depth-0" role="button">PDF</a>
-  <a href="https://doi.org/10.3390/virtualworlds4030030" class="btn btn-sm z-depth-0" Replace: role="button" target="_blank" rel="noopener noreferrer">Online</a>
+  <a href="{{ '/assets/pdf/Interaction Design Strategies for Socio-Spatial Embodiment in Virtual World Learning.pdf' | relative_url }}" class="btn btn-sm z-depth-0" role="button">PDF</a>
+  <a href="https://doi.org/10.3390/virtualworlds4030030" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">Online</a>
 - **Successful Teaching Strategies in Virtual World Education for Engineering and Computing.** A. N. Ebrahimi, M. L. Maher, and H. Ramaprasad. *IEEE Frontiers in Education Conference (FIE)*, 2025.<br>
-  <a href="{{ '/assets/pdf/ebrahimi2025teaching.pdf' | relative_url }}" class="btn btn-sm z-depth-0" role="button">PDF</a>
-  <a href="https://doi.org/10.1109/FIE63693.2025.11328593" class="btn btn-sm z-depth-0" Replace: role="button" target="_blank" rel="noopener noreferrer">Online</a>
+  <a href="{{ '/assets/pdf/Successful_Teaching_Strategies_in_Virtual_World_Education_for_Engineering_and_Computing.pdf' | relative_url }}" class="btn btn-sm z-depth-0" role="button">PDF</a>
+  <a href="https://doi.org/10.1109/FIE63693.2025.11328593" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">Online</a>
 - **Successful Practices for Avatars in Virtual World Learning: Perspectives from Experienced Educators.** A. N. Ebrahimi and H. Ramaprasad. *IEEE Digital Education and MOOCS Conference (DEMOcon)*, 2025.<br>
-  <a href="{{ '/assets/pdf/ebrahimi2025avatars.pdf' | relative_url }}" class="btn btn-sm z-depth-0" role="button">PDF</a>
-  <a href="https://doi.org/10.1109/DEMOcon65705.2025.11282660" class="btn btn-sm z-depth-0" Replace: role="button" target="_blank" rel="noopener noreferrer">Online</a>
+  <a href="{{ '/assets/pdf/Successful_Practices_for_Avatars_in_Virtual_Learning__Perspectives_from_Experienced_Educators.pdf' | relative_url }}" class="btn btn-sm z-depth-0" role="button">PDF</a>
+  <a href="https://doi.org/10.1109/DEMOcon65705.2025.11282660" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">Online</a>
 - **Advantages of Virtual Worlds versus Video Conferencing Platforms for Online Education: A Comparative Study.** A. N. Ebrahimi and H. Ramaprasad. *IEEE Digital Education and MOOCS Conference (DEMOcon)*, 2025.<br>
-  <a href="{{ '/assets/pdf/ebrahimi2025advantages.pdf' | relative_url }}" class="btn btn-sm z-depth-0" role="button">PDF</a>
-  <a href="https://doi.org/10.1109/DEMOcon65705.2025.11282851" class="btn btn-sm z-depth-0" Replace: role="button" target="_blank" rel="noopener noreferrer">Online</a>
+  <a href="{{ '/assets/pdf/Advantages_of_Virtual_Worlds_versus_Video_Conferencing_Tools_for_Online_Education__A_Comparative_Study.pdf' | relative_url }}" class="btn btn-sm z-depth-0" role="button">PDF</a>
+  <a href="https://doi.org/10.1109/DEMOcon65705.2025.11282851" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">Online</a>
 
 **Related case studies:** [Virtual Worlds or Video Calls? It Depends on the Activity]({{ '/projects/2_student-focus-groups/' | relative_url }}) · [Same Actions, Different Signals: Virtual World Design Patterns]({{ '/projects/3_interface-patterns/' | relative_url }})

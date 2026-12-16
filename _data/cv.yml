@@ -9,14 +9,15 @@
     - title: PhD in Computing and Information Systems
       institution: University of North Carolina at Charlotte, NC
         <br> Human-Centered Computing Lab
-      #year: 2021 - 2026
+      year: "2021 – 2026"
       description:
-        - "Dissertation: Design Patterns for Virtual World Learning Environments"
+        - "Dissertation: Design Patterns for Socio-Spatial Embodiment in Desktop Virtual World Learning Environments: Toward a Pattern Language"
+        - "Defended November 5, 2026"
 
         
     - title: Master of Science in Information Technology
       institution: University of North Carolina at Charlotte, NC
-      #year: 2021
+      year: "2021"
       description:
         - "Coursework: Human-Centered Design, Web Application Design, Augmented Reality User Experience, IT Project Management
         <br> Master Thesis: Revealing the Hidden Layers in an Environment: A Case Study of the Visualization of the Coronavirus Contamination and Navigation in a Hospital (an Augmented Reality Project)"
@@ -24,20 +25,20 @@
 
     - title: Master of Science in Design Computation
       institution: University of North Carolina at Charlotte, NC
-      #year: 2021
+      year: "2021"
       description:
         - "Coursework: Connective Environments Design, Computational Design Theory, Digital Fabrication"
 
     - title: Master of Science in Architectural Engineering
       institution: Rouzbahan Institute of Higher Education
-      #year: 2013
+      year: "2013"
       description:
         - "Coursework: Design Theory, Urban Design, Parametric Design"
 
 
     - title: Bachelor of Science in Architectural Engineering
       institution: Tabriz Art University
-      #year: 2010
+      year: "2010"
       description:
         - "Coursework: Architectural design, Prototyping, Design theory, 3D Modeling"
 
@@ -62,7 +63,7 @@
   contents:
     - title: Teaching Assistant
       institution: Human-Centered Computing Lab, UNC Charlotte
-      #year: 2021 - Present
+      year: "2021 – Present"
       description:
         - Developed the Socio-Spatial Embodiment Model for virtual learning environments through mixed-methods research, published across 5 venues (FIE 2022, 2024, 2025; ACM ISS 2023; Virtual Worlds Journal)
         - Conducted comprehensive qualitative research including in-depth educator interviews and student focus groups, to identify design strategies and interface patterns in virtual world education
@@ -73,24 +74,24 @@
         - Led teaching assistant teams for HCI, Rapid Prototyping, and Interaction Design Studio courses while conducting doctoral research on virtual environment design
     - title: Research Assistant
       institution: Integrated Design Research lab, UNC Charlotte, NC
-      #year: Jan.2021 – May 2021
+      year: "2021"
       description:
         - Researched and designed spatial typologies along human and machine perceptions by prototyping and programming a scanner robot using Raspberry Pi, proximity sensors, and lidar
     - title: Research Assistant
       institution: Studio Dickey Lab, UNC Charlotte, NC
-      #year: Jan.2021 – May 2021
+      year: "2019 – 2021"
       description:
         - Researched and designed origami acoustic structures by designing simulations in Rhinoceros 3D using the Grasshopper, and Pachyderm Acoustic plugins
         - Designed and prototyped origami structures using Rhinoceros 3D, Grasshopper
         - Presented and animated design patterns using Grasshopper, and Photoshop, with a final presentation using InDesign
     - title: Research Assistant
       institution: Urban Synergetic Lab, UNC Charlotte, NC
-      #year: Jan.2021 – May 2021
+      year: "2019 – 2021"
       description:
         - Researched mechanical computer shape grammar using the Logic Gate Simulator
     - title: Research Assistant
       institution: High-Performance Architecture Lab, Tarbiat Modarres University, Tehran, Iran
-      #year: Jan.2021 – May 2021
+      year: "2016 – 2019"
       description:
         - Researched and published papers on shape grammar
 
